@@ -3,8 +3,6 @@ import htmlpic from "./../../public/assets/htmlPic.png";
 import cssPic from "./../../public/assets/css.png";
 import tailwind from "./../../public/assets/tailwindcss.png";
 import javascriptimg from "./../../public/assets/js.png";
-import daisyUiPic from "./../../public/assets/daisyUiPic.png";
-import shadcn from "./../../public/assets/shadcn.png";
 import firebasePic from "./../../public/assets/firebasePic.png";
 import nodejsPic from "./../../public/assets/nodejsPic.png";
 import reactPic from "./../../public/assets/react.png";
@@ -21,7 +19,6 @@ import postman from "./../../public/assets/postman.webp";
 import playwright from "./../../public/assets/playwright.webp";
 import prisma from "./../../public/assets/prisma.png";
 import postgresql from "./../../public/assets/postgresql.png";
-import cvat from "./../../public/assets/CVAT.png";
 import SplitText from "./SplitText";
 import TrueFocus from "./TrueFocus";
 
@@ -36,8 +33,6 @@ const frontendTools: Tool[] = [
   { name: "HTML", kind: "Markup", color: "#E34F26", src: htmlpic },
   { name: "CSS", kind: "Styling", color: "#2965F1", src: cssPic },
   { name: "Tailwind CSS", kind: "Styling", color: "#38BDF8", src: tailwind },
-  { name: "daisyUI", kind: "Components", color: "#FFC63F", src: daisyUiPic },
-  { name: "shadcn/ui", kind: "Components", color: "#F4F4F5", src: shadcn },
   {
     name: "JavaScript",
     kind: "Language",
@@ -76,7 +71,6 @@ const platformTools: Tool[] = [
   { name: "Jira", kind: "Project tracking", color: "#0052CC", src: jira },
   { name: "Apidog", kind: "API testing", color: "#3CB371", src: apidog },
   { name: "Postman", kind: "API client", color: "#FF6C37", src: postman },
-  { name: "CVAT", kind: "Annotation", color: "#4CAF50", src: cvat },
 ];
 
 const ToolCard = ({ name, kind, color, src }: Tool) => (

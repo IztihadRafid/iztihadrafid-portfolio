@@ -16,7 +16,7 @@ const SocialCard = () => {
           Github
         </a>
         <a
-          href="https://drive.google.com/file/d/1O1vK0XrrxIwpAY36oqKVrXBr_oebkKHf/view?usp=drive_link"
+          href="https://drive.google.com/file/d/1N9RLojECtRDJCDvfzDzSMEqBbVpmLGIQ/view?usp=sharing"
           target="_blank"
           className="socialContainer containerTwo text-lg   "
         >
