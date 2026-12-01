@@ -6,7 +6,7 @@ import javascriptimg from "./../../public/assets/js.png";
 import firebasePic from "./../../public/assets/firebasePic.png";
 import nodejsPic from "./../../public/assets/nodejsPic.png";
 import reactPic from "./../../public/assets/react.png";
-import nextPic from "./../../public/assets/next.png";
+import nextPic from "./../../public/assets/nextJs.jpeg";
 import mongodb from "./../../public/assets/mongodb.png";
 import typescript from "./../../public/assets/type.png";
 import expressPic from "./../../public/assets/Express.png";
